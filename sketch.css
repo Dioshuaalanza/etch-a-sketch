@@ -1,0 +1,15 @@
+.sketch-size input{
+    width:30px;
+    width:50px;
+}
+.colors{
+    margin-top:50px;
+    top: 0;
+    left: 0;
+    display: flex;
+    position: fixed;
+}
+.colors button{
+    display: flex;
+    width:50px;  
+}
